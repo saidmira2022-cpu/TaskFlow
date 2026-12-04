@@ -18,7 +18,6 @@ TaskFlow is a task management application that allows users to authenticate and 
 - `lib/` : Flutter application source code
 - `android/` : Android configuration
 - `web/` : Web application configuration
-
 ## Screenshots
 
 ### Login
