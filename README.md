@@ -18,3 +18,23 @@ TaskFlow is a task management application that allows users to authenticate and 
 - `lib/` : Flutter application source code
 - `android/` : Android configuration
 - `web/` : Web application configuration
+
+## Screenshots
+
+### Login
+![Login](Screenshots/Capture.PNG)
+
+### Home
+![Home](Screenshots/Home.png.PNG)
+
+### Liste des tâches
+![Taches](Screenshots/Taches.png.PNG)
+
+### Ajouter une tâche
+![Ajouter](Screenshots/Ajouter.png.PNG)
+
+### Modifier une tâche
+![Modifier](Screenshots/Modifier.png.PNG)
+
+### Supprimer une tâche
+![Supprimer](Screenshots/Supprimer.png.PNG)
