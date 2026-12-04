@@ -1,17 +1,20 @@
-# taskflow_mobile
+# TaskFlow
 
-A new Flutter project.
+Task management application developed with Flutter, Spring Boot, SOAP and MySQL.
 
-## Getting Started
+## Technologies
+- Flutter & Dart
+- Spring Boot
+- Java
+- SOAP Web Services
+- REST API
+- MySQL
+- Firebase Authentication
 
-This project is a starting point for a Flutter application.
+## Description
+TaskFlow is a task management application that allows users to authenticate and manage their tasks through a Flutter interface connected to a Spring Boot REST API and SOAP web services.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Structure
+- `lib/` : Flutter application source code
+- `android/` : Android configuration
+- `web/` : Web application configuration
